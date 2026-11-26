@@ -1,0 +1,6 @@
+.git
+.openai
+.env
+.env.*
+data
+node_modules

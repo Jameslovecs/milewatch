@@ -1,0 +1,11 @@
+services:
+  milewatch:
+    build: .
+    ports:
+      - "127.0.0.1:4173:4173"
+    env_file: .env
+    volumes:
+      - milewatch-data:/app/data
+    restart: unless-stopped
+volumes:
+  milewatch-data:
